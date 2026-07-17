@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Card Door Solution | Har Print, Ghar Tak.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#222;
+}
+
+header{
+position:fixed;
+width:100%;
+background:#fff;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#0f4c81;
+}
+
+.logo span{
+color:#ff7b00;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+color:#444;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0f4c81;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 8%;
+color:#fff;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-size:58px;
+margin-bottom:15px;
+}
+
+.hero h2{
+font-size:28px;
+font-weight:400;
+color:#ffd369;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ff7b00;
+color:#fff;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+background:#0f4c81;
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.title h2{
+font-size:40px;
+color:#0f4c81;
+margin-bottom:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:20px;
+}
+
+.card h3{
+color:#0f4c81;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:1.7;
+}
+
+.pricing{
+background:#0f4c81;
+color:#fff;
+border-radius:20px;
+padding:40px;
+text-align:center;
+}
+
+.pricing h3{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.pricing ul{
+list-style:none;
+line-height:2;
+font-size:18px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about h2{
+color:#0f4c81;
+margin-bottom:20px;
+}
+
+.about p{
+line-height:1.9;
+font-size:17px;
+}
+
+.contact{
+background:#fff;
+text-align:center;
+padding:70px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.contact h2{
+color:#0f4c81;
+margin-bottom:15px;
+}
+
+footer{
+background:#0f4c81;
+padding:30px;
+text-align:center;
+color:#fff;
+margin-top:80px;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:42px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+margin:10px;
+display:inline-block;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Card <span>Door</span> Solution
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#about">Why Us</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Card Door Solution</h1>
+
+<h2>Har Print, Ghar Tak.</h2>
+
+<p>
+Professional ID Cards, Passport Photos, Color & Black-White Printing,
+School, Corporate & Hospital Cards delivered with quality and affordability.
+</p>
+
+<a href="#contact" class="btn">Order Now</a>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="title">
+<h2>Our Services</h2>
+<p>Everything you need for printing under one roof.</p>
+</div>
+
+<div class="services">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80">
+
+<h3>ID Card Printing</h3>
+
+<p>
+School IDs<br>
+Corporate IDs<br>
+Hospital IDs<br>
+Custom PVC Cards
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80">
+
+<h3>Passport & Photo Printing</h3>
+
+<p>
+Passport Size Photos<br>
+Visa Photos<br>
+Photo Prints up to A4 Size
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=80">
+
+<h3>Document Printing</h3>
+
+<p>
+Notes Printing<br>
+Assignments<br>
+Color Prints<br>
+Black & White Prints
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="pricing">
+
+<div class="pricing">
+
+<h3>Pricing Information</h3>
+
+<ul>
+
+<li>✔ Direct Copy ID Card (Image/PDF) – Budget Friendly</li>
+
+<li>✔ Professionally Edited & Designed ID Card – Premium Pricing</li>
+
+<li>✔ Color & Black/White Printing Available</li>
+
+<li>✔ Bulk Orders Available for Schools, Offices & Hospitals</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="about">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1000&q=80">
+
+</div>
+
+<div>
+
+<h2>Why Choose Us?</h2>
+
+<p>
+
+Every hustle story or bad experience leads to a business built with better ethics.
+
+As consumers ourselves, we understand how difficult it can be to find quality ID cards and printing services at affordable prices.
+
+That's why Card Door Solution focuses on:
+
+<br><br>
+
+✔ Premium Quality Prints
+
+<br>
+
+✔ Affordable Pricing
+
+<br>
+
+✔ Honest Service
+
+<br>
+
+✔ Fast Delivery
+
+<br>
+
+✔ Customer Satisfaction
+
+<br><br>
+
+<b>Keep Calm & Trust Us.</b>
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="contact">
+
+<h2>Contact Us</h2>
+
+<p><b>Card Door Solution</b></p>
+
+<p>📞 +91-XXXXXXXXXX</p>
+
+<p>📧 info@carddoorsolution.com</p>
+
+<p>📍 Your City, India</p>
+
+<br>
+
+<a href="#" class="btn">WhatsApp Now</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Card Door Solution • Har Print, Ghar Tak.
+
+</footer>
+
+</body>
+</html>
